@@ -40,7 +40,7 @@
 | 4  | 5  | 6  | 7  | 8  | 9  | 10 |
 | 11 | 12 | 13 | [14](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.-14-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [15](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 16 | 17 |
 | 18 | [19](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 20 | [21](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.21-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [22](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.22-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 23 | 24 |
-| 25 | 26 | [27](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.27-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28 | [29](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 30 | 31 |
+| 25 | 26 | [27](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.27-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28 | [29](https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us/wiki/01.29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [30](2026-01-30) | 31 |
 
 
 ### 2월
