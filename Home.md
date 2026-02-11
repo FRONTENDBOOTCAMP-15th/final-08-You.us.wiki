@@ -77,8 +77,8 @@
 
 ## 🔗주요 링크
 
-🌐 배포 URL: https://final-08-you-us-release.vercel.app/
-⚙️ API 서버: https://fesp-api.koyeb.app/market/
+🌐 배포 URL: https://final-08-you-us-release.vercel.app
+⚙️ API 서버: https://fesp-api.koyeb.app/market
 📦 https://github.com/FRONTENDBOOTCAMP-15th/final-08-You.us
 
 
