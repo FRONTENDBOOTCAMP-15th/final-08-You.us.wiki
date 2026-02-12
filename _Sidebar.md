@@ -1,4 +1,4 @@
-- [[Home]]
+
 
 <details>
   <summary><h2>프로젝트 소개</h2></summary>
