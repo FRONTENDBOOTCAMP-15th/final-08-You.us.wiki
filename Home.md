@@ -23,7 +23,14 @@
 | 발표 | 한정아 | 마이페이지 <내 정보 보기, 내 주문 보기, 내 후기 보기, 찜한 상품 보기> |
 | 서기 | 김여경 | 상품 목록페이지, 장바구니 페이지 |
 
+## 👥 팀원 역할 및 소개
 
+
+| <img src="https://github.com/user-attachments/assets/086f749a-6853-4ef2-af15-c31c45026921" width="150" height="150"/> | <img src="https://github.com/user-attachments/assets/6303821d-b562-4ad9-ae4d-99b84770263b" width="150" height="150"/> | <img src="https://github.com/user-attachments/assets/72d6d5c9-1506-4e7f-a578-6726deff614d" width="150" height="150"/> | <img src="https://github.com/user-attachments/assets/d0b7c7e1-8803-4ca9-84e6-5357219d3d17" width="150" height="150"/> |
+| :------------------------------------: | :------------------------------------: | :-------------------------------------: | :------------------------------------: |
+| **소혜림** | **이승규** | **한정아** | **김여경** |
+| PM | PL | 발표 | 서기 |
+| 인트로 페이지<br />선물 추천 테스트 페이지<br />로그인 페이지<br />회원가입 페이지<br />주문/결제 페이지 | 메인 페이지<br />상품 상세 페이지 | <details><summary>**마이페이지**</summary>내 정보 보기 / 수정<br />내 주문 보기 / 배송 조회<br />내 후기 보기 / 작성 / 수정<br />찜한 상품 보기</details> | 상품 목록 페이지<br />장바구니 페이지 |
 
 <br/>
 
