@@ -48,7 +48,7 @@
 **개발 환경 및 구조 세팅**
 
 - Tailwind 폴더 구조 가이드 정리
-- [you.us](http://you.us/) 프로젝트 구조 생성 및 전체 config 세팅
+- You,US 프로젝트 구조 생성 및 전체 config 세팅
 - Git Issue 생성하여 작업 단위 관리
 
 
